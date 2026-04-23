@@ -1,0 +1,26 @@
+.navbar {
+  background: #2c2c2c;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+}
+
+.logo {
+  background: #3d8c4a;
+  border-radius: 4px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  color: white;
+}
+
+.brand {
+  font-size: 15px;
+  font-weight: 500;
+}

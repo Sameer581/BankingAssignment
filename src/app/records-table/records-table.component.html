@@ -1,0 +1,30 @@
+<div class="table-container">
+  <div class="controls">
+    <input type="date" [(ngModel)]="selectedDate" class="date-input" />
+    <button class="btn btn-success" (click)="onFilter()">Filter</button>
+  </div>
+
+  <table class="tx-table table-striped table-hovered table-bordered" >
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Description</th>
+        <th class="user-select-none" style="cursor:pointer" (click)="sortByAmount()">Amount ($)</th>
+        <th>Type</th>
+        <th>Available Balance</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let tx of displayedTransactions">
+        <td>{{ tx.date }}</td>
+        <td>{{ tx.description }}</td>
+        <td>{{ tx.amount }}</td>
+        <td>{{ getTypeLabel(tx.type) }}</td>
+        <td>{{ tx.balance }}</td>
+      </tr>
+      <tr *ngIf="displayedTransactions.length === 0">
+        <td colspan="5" class="empty">No transactions found.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
